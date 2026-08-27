@@ -1,0 +1,20 @@
+{
+    "deploy": [
+        "./deploy.md"
+    ],
+    "docs": "",
+    "features": [
+        "DAC",
+        "Qwiic",
+        "RGB LED",
+        "USB-C"
+    ],
+    "images": [
+        "ABX00142_01.iso_1000x750.jpg"
+    ],
+    "mcu": "ra4m1",
+    "product": "Nano R4",
+    "thumbnail": "",
+    "url": "https://store.arduino.cc/products/nano-r4",
+    "vendor": "Arduino"
+}

@@ -153,6 +153,17 @@ rx             P410            P402            P301
 =============  ==============  ==============  ==============
 
 
+The Arduino Nano R4 uses USB CDC for the REPL, so its single UART is fully
+available to the user.
+
+=================  ==============
+Arduino Nano R4    UART2
+=================  ==============
+tx                 P302 (D1)
+rx                 P301 (D0)
+=================  ==============
+
+
 =============  ==============  ==============  ==============
 EK-RA4W1       UART1           UART4(REPL)     UART9
 =============  ==============  ==============  ==============
@@ -269,6 +280,16 @@ cs             P206
 =============  ====
 
 
+=================  ==========
+Arduino Nano R4    SPI1
+=================  ==========
+sck                P111 (D13)
+mosi               P109 (D11)
+miso               P110 (D12)
+cs                 P112 (D10)
+=================  ==========
+
+
 =============  ====
 EK-RA4W1       SPI0
 =============  ====
@@ -336,6 +357,20 @@ EK-RA4M1             -
 scl            not supported
 sda            not supported
 =============  =============
+
+I2C0 on the Arduino Nano R4 goes to the Qwiic connector.  The board runs at 5V,
+so that connector sits behind a level translator that shifts the bus down to
+3.3V, and it carries pull-up resistors on both sides.  I2C1 is on the A4/A5
+header pins, which connect straight to the MCU at 5V logic with no pull-ups
+fitted, so an external pull-up (4.7k - 10k to 5V) on each line is required
+before I2C(1) can be used.
+
+=================  ============  ==========
+Arduino Nano R4    I2C0          I2C1
+=================  ============  ==========
+scl                P400 (Qwiic)  P100 (A5)
+sda                P401 (Qwiic)  P101 (A4)
+=================  ============  ==========
 
 =============  ====
 EK-RA4W1       I2C0

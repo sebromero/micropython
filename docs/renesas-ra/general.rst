@@ -38,5 +38,9 @@ For the manual and other references for the board and RA Family MCU, please refe
 
 For the manual and other references for the board and RA Family MCU, please refer to the web page: `EK-RA6M1 <https://www.renesas.com/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m1-ra6m1-mcu-group-evaluation-board>`_
 
+* Arduino Nano R4
+
+For the manual and other references for the board, please refer to the web page: `Arduino Nano R4 <https://docs.arduino.cc/hardware/nano-r4/>`_
+
 For more information, please visit the web page: `<https://github.com/renesas/micropython/wiki>`_
 

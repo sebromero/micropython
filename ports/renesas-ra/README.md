@@ -17,6 +17,7 @@ Currently supported board product names are:
 - EK-RA6M1
 - EK-RA4M1
 - EK-RA4W1
+- Arduino Nano R4
 
 Please refer to the quick reference of `renesas-ra` port for more
 information about the boards.
@@ -59,7 +60,7 @@ Then to build for a given board subdirectory name, run:
   The default board subdirectory name is EK_RA6M2 (which is for EK-RA6M2 board)
 but any of the names of the subdirectories in the `boards/` directory can be
 passed as the argument to `BOARD=`; for example `RA4M1_CLICKER`, `EK_RA4M1`,
-`EK_RA4W1` and `EK_RA6M1`.
+`EK_RA4W1`, `EK_RA6M1` and `ARDUINO_NANO_R4`.
 The above command should produce binary images `firmware.hex` in the
 build-EK_RA6M2/` subdirectory (or the equivalent directory for the board specified).
 
@@ -82,6 +83,10 @@ by opening one of the `configuration.xml` files in the board folders.
 Once the `configuration.xml` file is opened in RA Smart Configurator and modified as
 needed, the "Generate Project Content" button can be pressed to export new copies
 of the `ra_cfg` and `ra_gen` folders.
+
+The `ARDUINO_NANO_R4` board has no `configuration.xml`: its `ra_cfg` and `ra_gen`
+files were written by hand, starting from the `EK_RA4M1` ones and applying the
+clock, pin and interrupt configuration that the Arduino `NANOR4` variant uses.
 
 ## Supported/Unsupported functions
 Please refer to the `renesas-ra` quick reference.

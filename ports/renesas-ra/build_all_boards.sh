@@ -24,3 +24,8 @@ export BOARD="EK_RA6M1"
 DT=`date +%Y%m%d%H%M`
 make DEBUG=1 BOARD=${BOARD} clean 2>&1 | tee ${BOARD}_build_${DT}.log
 make DEBUG=1 BOARD=${BOARD}       2>&1 | tee -a ${BOARD}_build_${DT}.log
+#
+export BOARD="ARDUINO_NANO_R4"
+DT=`date +%Y%m%d%H%M`
+make DEBUG=0 BOARD=${BOARD} clean 2>&1 | tee ${BOARD}_build_${DT}.log
+make DEBUG=0 BOARD=${BOARD}       2>&1 | tee -a ${BOARD}_build_${DT}.log
